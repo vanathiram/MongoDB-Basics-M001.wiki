@@ -1,5 +1,6 @@
-Compass is the visual Interface to MongoDB.
-If you have not yet downloaded Compass, please follow these instructions. Then answer the question below.
+Compass is the visual Interface for MongoDB.
+
+To downloaded Compass, please follow these instructions. 
 
 Please download Compass from the MongoDB Download Center.
 Install Compass on your computer from the download.
@@ -19,6 +20,14 @@ From the compass when you connect to a cluster the navigation panel on the left 
 
 ### Schema:
 For example, lets click the video database and select movies collection.By clicking the schema view we will be able to see the details about all the fields in the documents within that collection.This provides the summary of schema or data fields.
+In schema view field is represented by its name, datatype and graph showing the fraction of document having a given value.Hovering over the graph gives what fraction of documents with given value.
 
 ### Documents:
-This view helps us to see all the documents in this collection .Along with the fields
+This view helps us to see all the documents in this collection along with the fields.
+
+String integer dates and float are the common data type.Double is one type of float used in MOngoDB. Sometimes multiple data types may be used for same field.Compass has the ability to accept multiple data types which will be of great help.
+
+Scalar value types
+MongoDB supports Aggregate data types.
+
+
