@@ -28,6 +28,14 @@ This view helps us to see all the documents in this collection along with the fi
 String integer dates and float are the common data type.Double is one type of float used in MOngoDB. Sometimes multiple data types may be used for same field.Compass has the ability to accept multiple data types which will be of great help.
 
 Scalar value types
-MongoDB supports Aggregate data types.
+MongoDB supports Aggregate data types and Geo spatial data.
+Fields with documents as values.nested fields are fields within one field.Documents can be nested inside a field.The fields might have values like strings, int, float,date. MongoDB supports filtering documents based on the values to fields nested in that documents.
+
+In addition to nested documents MongoDB supports array values for fields. It has flexible data models.
+
+Mixing document values fields and array value fields.Array having nested documents.Arrays nested in documents and documents having nested arrays as objects.
+
+Geo spatial  is not value type per say using doc structure it stores varies shapes,calculate distance radius.Filter data using collections with ref to Geo spatial data.
+As is evidenced by the Compass user interface, MongoDB provides specific support for documents, arrays, and geospatial data. Rainfall and air pressure may be represented as decimal, integer, or other types of values, but neither Compass nor MongoDB recognize any type of weather data in order to provide specialized support.
 
 
