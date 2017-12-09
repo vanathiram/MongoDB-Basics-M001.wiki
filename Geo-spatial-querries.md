@@ -1,0 +1,3 @@
+Map widget depicting coordinates which can be zoomed in and centered in and drag to a radius.
+
+In Compass, navigate to either the schema view or the documents view for the ships.shipwrecks collection. To get the correct answer, locate Cancun, Mexico on the map for the coordinates field. Click on the name, "Cancun" on the map, press the shift key on your keyboard and drag your mouse to a radius that encompasses the coast of Cancun. Click the "APPLY" button near the filter form field. I found three shipwrecks.This was the example given in the course.
